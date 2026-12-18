@@ -1,127 +1,187 @@
-# 👋 Hi, I'm Abdellatif El Majdoubi!
+# 👋 Hi, I'm Abdellatif El Majdoubi
 
-### 🤖 Robotics & Artificial Intelligence Developer
-**ROS2 | MoveIt2 | Gazebo | MuJoCo | Cyberwave | Computer Vision | AI Agents**
+## 🤖 Robotics & Artificial Intelligence Developer
+
+**Robotics | Physical AI | Embodied AI | Computer Vision | Multi-Agent Systems**
 
 📍 Rome, Italy
 
-I'm a Robotics and AI Developer with a Master's degree in Intelligent Systems and Energy and one year of doctoral research experience in AI for autonomous robotic systems.
+I am a Robotics and AI Developer with a Master's degree in Intelligent Systems and Energy and one year of doctoral research experience in artificial intelligence for autonomous robotic systems.
 
-My interests include **robotic manipulation, embodied AI, computer vision, intelligent agents, and assistive robotics**.
+My work focuses on bridging artificial intelligence and the physical world through robotic manipulation, computer vision, digital twins, intelligent agents, and assistive robotics.
 
-My long-term goal is to become a Robotics Engineer and Researcher and pursue a PhD in Robotics and Embodied AI.
+I am particularly interested in industrial research and the development of intelligent robotic systems that improve people's lives.
 
 ---
 
-## 🤖 Current Project — AI-Powered Assistive Robotic Arm
+## 🚀 Featured Projects
 
-I'm currently working on an assistive robotics project at **Pedius**, developing a robotic arm designed to help people with limited mobility perform everyday activities.
+### 🤖 SO101 CareBot — AI-Powered Assistive Robotics
 
-### 🎯 Project Goals
-- Assist people with drinking and eating.
-- Pick up and manipulate everyday objects.
-- Develop intelligent robotic grasping.
-- Integrate computer vision and motion planning.
-- Transfer validated capabilities from simulation to real hardware.
+An intelligent assistive robotic system designed to help people with limited mobility perform everyday activities, particularly drinking and eating.
 
-### 🛠️ Technologies
-- **Robotic Arm:** MyCo / Elfin E05
-- **Robotic Hand:** Allegro Hand
-- **Robotics Framework:** ROS2 Humble
-- **Motion Planning:** MoveIt2
-- **Simulation:** Gazebo Fortress and MuJoCo
-- **Digital Twin:** Cyberwave
-- **Computer Vision:** YOLO26 and YOLOE-26
-- **Programming:** Python
+**Key components:**
 
-### 🚀 Current Development
+- Multi-agent AI architecture
+- Natural language and voice interaction
+- Real-time 3D mouth tracking
+- Computer vision
+- MuJoCo physics simulation
+- Inverse kinematics and robotic manipulation
+- Safety-oriented control architecture
+- SO-101 and LeRobot hardware integration
 
-I have been working on robot simulation, digital twin integration, robotic joint control, virtual cameras, and computer vision.
+**Current status:** Software and simulation developed. Physical hardware integration and validation are pending robot delivery.
 
-My next goal is to improve autonomous object localization, grasping, and safe manipulation before testing on the physical robotic arm.
+### 👁️ Real-Time 3D Mouth Tracking
+
+A computer vision system designed to estimate mouth position in real time for assistive robotic applications.
+
+**Technologies and capabilities:**
+
+- OpenCV and MediaPipe
+- 3D mouth position estimation
+- Camera and distance calibration
+- ArUco-based camera-to-robot calibration
+- Head pose estimation
+- Mouth opening detection
+- Real-time filtering and reliability estimation
+- UDP communication for robotic integration
+
+**Status:** Public open-source project under the MIT license. Physical robot integration remains to be validated.
+
+### 📊 Universal Data Analyst — Commercial AI Product
+
+A local multi-agent data analysis system that transforms raw CSV and Excel datasets into statistical insights, interactive visualizations, and professional reports.
+
+**Key features:**
+
+- Automated data inspection and cleaning
+- Statistical analysis
+- Interactive data visualization
+- Professional PDF report generation
+- Multi-agent architecture
+- Optional local LLM integration with Ollama
+- Local analysis without requiring paid AI APIs
+
+**Status:** Approved and commercially available on the Agensi marketplace since December 2026.
+
+### 🦾 AI-Powered Assistive Robotic Arm — Industrial Project
+
+Development of an assistive robotic system at Pedius, focused on robotic manipulation and assistance for people with limited mobility.
+
+**Technologies:**
+
+- MyCo / Elfin E05 robotic arm
+- Allegro Hand
+- ROS2 Humble
+- MoveIt2
+- Gazebo Fortress
+- MuJoCo
+- Cyberwave Digital Twin
+- URDF and Xacro
+- Computer vision and virtual cameras
+
+**Research and development activities:**
+
+- Robotic modeling and simulation
+- Digital twin integration
+- Joint control and motion planning
+- Robotic grasping and object manipulation
+- Assistive drinking and feeding simulations
+- Preparation for sim-to-real transfer
+
+### 🧠 Robot Engineering AI Assistant
+
+A multi-agent AI assistant designed to support robotics software engineering.
+
+Developed as part of the Google × Kaggle AI Agents Intensive Course capstone project.
+
+### 📚 PDF Concept Map Generator
+
+Multilingual concept map generation from PDF documents using local large language models.
+
+Supports Arabic, Italian, and English.
+
+### 📈 KPI Dashboard
+
+An interactive data analytics dashboard developed using Python and Streamlit.
 
 ---
 
 ## 🎓 Education & Research
 
+### Master's Program — Data Science and Artificial Intelligence
 
-### 🎓 Master's Program — Data Science and Artificial Intelligence
-International Telematic University UNINETTUNO, Italy  
-Professional Master's Program — 1,500 hours  
-Focus: Machine Learning, Data Analytics, Artificial Intelligence,
-Big Data, Cloud Computing, Python, and Generative AI.
+International Telematic University UNINETTUNO, Italy
 
-### 🎓 Master's Degree — Intelligent Systems and Energy
+Professional Master's Program — 1,500 hours
+
+Focus areas:
+
+- Machine Learning
+- Artificial Intelligence
+- Data Analytics
+- Big Data and Cloud Computing
+- Generative AI
+- Python
+
+### Master's Degree — Intelligent Systems and Energy
+
 Faculty of Sciences and Techniques, Fez, Morocco
 
-### 🎓 Bachelor's Degree — Electrical Engineering
+### Bachelor's Degree — Electrical Engineering
+
 Faculty of Sciences and Techniques, Fez, Morocco
-### 🔬 PhD Research Experience — AI for Autonomous Robotics (2024–2025)
 
-Completed the first year of a PhD research program focused on
-Artificial Intelligence for autonomous robotic systems and
-energy-aware robotics.
+### Doctoral Research Experience — AI for Autonomous Robotics
 
-The PhD program was not completed.
+2024–2025
 
+One year of doctoral research focused on artificial intelligence for autonomous robotic systems and energy-aware robotics.
 
----
+Doctoral program not completed.
 
-## 🧠 Artificial Intelligence & AI Agents
+### Additional Training
 
-I have practical experience developing applications using:
-
-- Large Language Models (LLMs)
-- AI Agents and multi-agent architectures
-- Model Context Protocol (MCP)
-- Python and APIs
-- Natural Language Processing (NLP)
-- Local LLMs with Ollama
-- Computer Vision
-
-I also completed Google's 5-Day AI Agents Intensive Course.
-
----
-
-## 💻 Featured Projects
-
-### 🤖 Robot Engineering AI Assistant
-Multi-agent AI assistant designed to support robotics software engineering.
-
-### 🧠 PDF Concept Map Generator
-Multilingual concept map generation from PDF documents using local LLMs.
-
-### 📊 Data Analyst Agent
-AI-powered data analysis using local LLMs, interactive charts, and automated reports.
-
-### 📈 KPI Dashboard
-Interactive dashboard developed with Python and Streamlit.
+Google × Kaggle — 5-Day AI Agents Intensive Course
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, Bash, JavaScript
-
-**Robotics:** ROS2, MoveIt2, Gazebo, MuJoCo, URDF, Robotic Manipulation
-
-**AI & Computer Vision:** Machine Learning, YOLO, LLMs, AI Agents, MCP
-
-**Tools:** Git, GitHub, Linux, VS Code, Cyberwave SDK
+| Domain | Technologies |
+|---|---|
+| Programming | Python, Bash, JavaScript |
+| Robotics | ROS2, MoveIt2, URDF, Xacro, LeRobot |
+| Simulation | MuJoCo, Gazebo, Cyberwave |
+| Robotic Manipulation | Inverse Kinematics, Motion Planning, Grasping |
+| Computer Vision | OpenCV, MediaPipe, YOLO, ArUco |
+| Artificial Intelligence | Machine Learning, LLMs, AI Agents |
+| Agentic AI | Multi-Agent Systems, MCP, Ollama |
+| Data Science | Pandas, NumPy, Plotly, Streamlit |
+| Development Tools | Linux, Git, GitHub, VS Code |
 
 ---
 
-## 🎯 Career Goals
+## 🔬 Research Interests
 
-My ambition is to contribute to the development of intelligent robotic systems that can interact safely and effectively with the physical world.
-
-I'm particularly interested in:
-
-- Robotics Engineering
-- Embodied AI
+- Physical AI and Embodied AI
+- Vision-Language-Action Models (VLA)
+- Robot Learning and Imitation Learning
 - Autonomous Robotic Systems
-- Computer Vision for Robotics
-- Sim-to-Real Transfer
+- Human-Robot Interaction
 - Assistive Robotics
+- Intelligent Robotic Manipulation
+- Digital Twins and Sim-to-Real Transfer
+- Multi-Agent AI Systems
 
-**My goal is to turn AI research into real robotic applications that improve people's lives.**
+---
+
+## 🎯 Career & Research Goals
+
+My goal is to become a Robotics Engineer and Researcher, contributing to the development of intelligent robotic systems that interact safely and effectively with the physical world.
+
+I am interested in industrial research opportunities and pursuing a PhD in Robotics, Artificial Intelligence, and Embodied AI.
+
+**Turning artificial intelligence into real-world robotic applications that improve people's lives.**
